@@ -1,7 +1,7 @@
 # Header Navigation
 navigation:
-  - label: Home
-    url: /
+  - label: Features
+    url: /features/
   - label: About
     url: /about/
   - label: Blog

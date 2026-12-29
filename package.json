@@ -37,7 +37,7 @@
   "type": "module",
   "scripts": {
     "clean": "rimraf ./_site ./.cache",
-    "start": "ELEVENTY_ENV=development npm-run-all --parallel watch:*",
+    "start": "cross-env ELEVENTY_ENV=development npm-run-all --parallel watch:*",
     "dev": "npm run start",
     "build": "ELEVENTY_ENV=production NODE_ENV=production npm-run-all --serial build:js build:css build:11ty postbuild",
     "watch:11ty": "eleventy --serve --quiet",
@@ -60,6 +60,7 @@
     "@types/markdown-it": "^14.2.0",
     "@zachleat/table-saw": "^1.1.1",
     "alpinejs": "^3.17.6",
+    "cross-env": "^10.1.0",
     "eleventy-plugin-phosphoricons": "^2.2.0",
     "eleventy-plugin-speculation-rules": "^2.2.0",
     "esbuild": "^0.28.2",
