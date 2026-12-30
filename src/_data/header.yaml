@@ -15,4 +15,4 @@ show_search: true
 # Call to action button
 cta:
   label: Get Started
-  url: /contact/
+  url: /

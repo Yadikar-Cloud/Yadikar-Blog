@@ -1,12 +1,12 @@
 # Site Metadata
-title: Electric Lime
-description: A vibrant 11ty starter with Tailwind CSS and Alpine.js. Fast, accessible, and beautifully designed.
-url: https://electric-lime-starter.freshjuice.dev
+title: Yadikar
+description: Search, organize, discover and upgrade your browser home pages with news, weather, and apps.
+url: https://www.yadikar.it/
 language: en
-author: FreshJuice
-email: contact@freshjuice.dev
+author: Yadikar
+email: info@yadikar.it
 
 # Social/SEO
-twitter: "@FreshJuiceDev"
-image: /blog-assets/images/og-placeholder.png
+twitter: "@yadikar_it"
+image: /blog-assets/images/yadikar-demo.png
 themeColor: "#65a30d"

@@ -14,19 +14,16 @@ columns:
 
   - title: Resources
     links:
-      - label: Typography
-        url: /typography/
-      - label: Form Elements
-        url: /form-test/
-      - label: GitHub
-        url: https://github.com/freshjuice-dev/electric-lime-11ty-starter
+      - label: Yadikar Editor
+        url: https://editor.yadikar.it/
         external: true
-      - label: 404 Page
-        url: /404.html
+      - label: Yadikar Typist
+        url: https://typist.yadikar.it/
+        external: true
 
 # Legal links
 legal:
   - label: Privacy Policy
-    url: /privacy/
+    url: privacy.html
   - label: Terms of Service
-    url: /terms/
+    url: terms.html
