@@ -4,7 +4,7 @@ description: A step-by-step guide to set Yadikar as homepage on Chrome web brows
 date: 2026-12-30
 author: Yadikar
 slug: how-to-make-yadikar-your-homepage-on-chrome
-image: https://www.yadikar.it/img/sunset.webp
+image: https://www.yadikar.it/img/river.webp
 image_alt: Yadikar Homepage
 tags:
   - Google Chrome
@@ -33,16 +33,24 @@ tags:
 
 1. Open Google Chrome web browser on your mobile. then tap on three dots button on top right corner. then scroll to bottom and tap on "Settings" button (3rd last).
 
-![Alt text](/blog-assets/images/Chrome/Mobile/step-1.png)
+<img src="/blog-assets/images/Chrome/Mobile/step-1.jpg"
+     alt="Edge mobile homepage settings"
+     style="display: block; width: 100%; max-width: 300px; height: auto; margin: 0 auto;">
 
 2. On the "Settings" page, go to "Advanced" section, then tap on "Homepage" button. 
 
-![Alt text](/blog-assets/images/Chrome/Mobile/step-1.png)
+<img src="/blog-assets/images/Chrome/Mobile/step-2.jpg"
+     alt="Edge mobile homepage settings"
+     style="display: block; width: 100%; max-width: 300px; height: auto; margin: 0 auto;">
 
 3. On the "Homepage" page set the switch to "On" position. Then select the second option in "Open this page" section, then insert "https://www.yadikar.it/".
 
-![Alt text](/blog-assets/images/Chrome/Mobile/step-1.png)
+<img src="/blog-assets/images/Chrome/Mobile/step-3.jpg"
+     alt="Edge mobile homepage settings"
+     style="display: block; width: 100%; max-width: 300px; height: auto; margin: 0 auto;">
 
 4. Then Go back to main page of Chrome and click on "Home" icon on top left to open Yadikar.
 
-![Alt text](/blog-assets/images/Chrome/Mobile/step-1.png)
+<img src="/blog-assets/images/Chrome/Mobile/step-4.jpg"
+     alt="Edge mobile homepage settings"
+     style="display: block; width: 100%; max-width: 300px; height: auto; margin: 0 auto;">
