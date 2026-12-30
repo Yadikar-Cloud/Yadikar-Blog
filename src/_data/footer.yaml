@@ -12,7 +12,7 @@ columns:
       - label: Contact
         url: /contact/
 
-  - title: Resources
+  - title: Links
     links:
       - label: Yadikar Editor
         url: https://editor.yadikar.it/
