@@ -1,68 +1,48 @@
 ---
-title: Alpine.js for Beginners
-description: A gentle introduction to Alpine.js - the lightweight JavaScript framework that brings interactivity to your HTML without the complexity.
-date: 2025-01-01
-author: jane-smith
-slug: alpine-js-for-beginners
-image: /blog-assets/images/pexels-pixabay-51958.jpg
-image_alt: Mountain landscape
+title: How to make Yadikar your homepage on Chrome
+description: A step-by-step guide to set Yadikar as homepage on Chrome web browser.
+date: 2026-12-30
+author: Yadikar
+slug: how-to-make-yadikar-your-homepage-on-chrome
+image: https://www.yadikar.it/img/sunset.webp
+image_alt: Yadikar Homepage
 tags:
-  - javascript
-  - alpine
+  - Google Chrome
+  - Homepage
 ---
 
-Alpine.js is a rugged, minimal tool for composing behavior directly in your markup. Think of it as Tailwind for JavaScript.
+## Desktop
 
-## Why Alpine.js?
+1. Open Google Chrome web browser on your PC. then click on three dots button on top right corner. then click on "Settings" button on the bottom of the popup.
 
-When you need just a sprinkle of interactivity, reaching for React or Vue might be overkill. Alpine.js fills that gap perfectly.
+![Alt text](/blog-assets/images/Chrome/PC/step-1.png)
 
-### Key Benefits
+2. On the "Settings" tab, click on the "On startup" button on the left sidebar. Then choose the "Open a specific page or set of pages" option, 
 
-- **Lightweight** - Only ~17kb minified
-- **No build step** - Just drop it in
-- **Declarative** - Write behavior in HTML
-- **Reactive** - Data binding that just works
+![Alt text](/blog-assets/images/Chrome/PC/step-2.png)
 
-## Getting Started
+3. Then click on the "Add a new page" button. This will open a new dialog "Add a new page". In the "Site URL" field insert "https://www.yadikar.it/" and click "Add". 
 
-Add Alpine to your page:
+![Alt text](/blog-assets/images/Chrome/PC/step-3.png)
 
-```html
-<script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
-```
+4. Then close the Chrome and reopen Chrome.
 
-## Your First Component
+![Alt text](/blog-assets/images/Chrome/PC/step-4.png)
 
-```html
-<div x-data="{ open: false }">
-  <button @click="open = !open">Toggle</button>
-  <div x-show="open">
-    Hello, Alpine!
-  </div>
-</div>
-```
+### Mobile
 
-That's it! No configuration, no compilation - just works.
+1. Open Google Chrome web browser on your mobile. then tap on three dots button on top right corner. then scroll to bottom and tap on "Settings" button (3rd last).
 
-## Core Directives
+![Alt text](/blog-assets/images/Chrome/Mobile/step-1.png)
 
-| Directive | Purpose |
-|-----------|---------|
-| `x-data` | Define reactive data |
-| `x-show` | Toggle visibility |
-| `x-if` | Conditional rendering |
-| `x-for` | Loop through items |
-| `x-bind` | Bind attributes |
-| `x-on` | Listen to events |
-| `x-model` | Two-way binding |
+2. On the "Settings" page, go to "Advanced" section, then tap on "Homepage" button. 
 
-## When to Use Alpine
+![Alt text](/blog-assets/images/Chrome/Mobile/step-1.png)
 
-- Dropdowns and modals
-- Tabs and accordions
-- Form validation
-- Simple state management
-- Enhancing server-rendered HTML
+3. On the "Homepage" page set the switch to "On" position. Then select the second option in "Open this page" section, then insert "https://www.yadikar.it/".
 
-Alpine.js is perfect when you need interactivity without the overhead of a full framework.
+![Alt text](/blog-assets/images/Chrome/Mobile/step-1.png)
+
+4. Then Go back to main page of Chrome and click on "Home" icon on top left to open Yadikar.
+
+![Alt text](/blog-assets/images/Chrome/Mobile/step-1.png)
