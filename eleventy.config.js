@@ -21,8 +21,8 @@ export default function (eleventyConfig) {
   plugins(eleventyConfig);
 
   // Pass-through copies
-  eleventyConfig.addPassthroughCopy({ "src/assets/images": "assets/images" });
-  eleventyConfig.addPassthroughCopy({ "src/assets/fonts": "assets/fonts" });
+  eleventyConfig.addPassthroughCopy({ "src/assets/images": "blog-assets/images" });
+  eleventyConfig.addPassthroughCopy({ "src/assets/fonts": "blog-assets/fonts" });
   eleventyConfig.addPassthroughCopy({ "src/static": "/" });
 
   // Watch targets
@@ -32,7 +32,7 @@ export default function (eleventyConfig) {
   // Server options
   eleventyConfig.setServerOptions({
     port: 8080,
-    watch: ["_site/assets/css/**/*.css", "_site/assets/js/**/*.js"],
+    watch: ["_site/blog-assets/css/**/*.css", "_site/blog-assets/js/**/*.js"],
   });
 
   return {

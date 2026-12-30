@@ -19,7 +19,7 @@
   {% include "partials/metatags.njk" %}
 
   {# CSS #}
-  <link rel="stylesheet" href="/assets/css/main.css?v={{ build.timestamp.raw }}">
+  <link rel="stylesheet" href="/blog-assets/css/main.css?v={{ build.timestamp.raw }}">
 
   {# GitHub Fork Ribbon #}
   {% if theme.show_github_ribbon %}
@@ -60,7 +60,7 @@
   {% include "partials/footer.njk" %}
 
   {# JavaScript #}
-  <script defer src="/assets/js/main.js?v={{ build.timestamp.raw }}"></script>
+  <script defer src="/blog-assets/js/main.js?v={{ build.timestamp.raw }}"></script>
 
   {# Pagefind search (only on pages with pagefind: true) #}
   {% if pagefind %}
