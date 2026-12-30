@@ -41,7 +41,7 @@ export default function () {
     environment: process.env.ELEVENTY_ENV || "development",
     isProduction,
     url: isProduction
-      ? "https://electric-lime-starter.freshjuice.dev"
+      ? "https://www.yadikar.it/"
       : "http://localhost:8080",
     hash: {
       short: hash.slice(0, 7),
