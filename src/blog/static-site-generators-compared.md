@@ -4,7 +4,7 @@ description: A comparison of popular static site generators - Eleventy, Astro, H
 date: 2024-12-20
 author: jane-smith
 slug: static-site-generators-compared
-image: /assets/images/pexels-psco-27269.jpg
+image: /blog-assets/images/pexels-psco-27269.jpg
 image_alt: Computer code on screen
 tags:
   - jamstack

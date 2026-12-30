@@ -4,7 +4,7 @@ description: Explore powerful CSS features that have landed in browsers recently
 date: 2024-12-28
 author: john-doe
 slug: modern-css-techniques
-image: /assets/images/pexels-wendyaffieplaas-1178610.jpg
+image: /blog-assets/images/pexels-wendyaffieplaas-1178610.jpg
 image_alt: Abstract geometric shapes
 tags:
   - css

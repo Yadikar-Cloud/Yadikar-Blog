@@ -4,7 +4,7 @@ description: Explore the exciting new features in Tailwind CSS v4, including the
 date: 2025-01-10
 author: jane-smith
 slug: tailwind-css-v4-new-features
-image: /assets/images/pexels-nietjuhart-2820144.jpg
+image: /blog-assets/images/pexels-nietjuhart-2820144.jpg
 image_alt: Abstract colorful design
 tags:
   - css

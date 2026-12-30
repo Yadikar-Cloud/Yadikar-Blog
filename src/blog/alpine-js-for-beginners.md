@@ -4,7 +4,7 @@ description: A gentle introduction to Alpine.js - the lightweight JavaScript fra
 date: 2025-01-01
 author: jane-smith
 slug: alpine-js-for-beginners
-image: /assets/images/pexels-pixabay-51958.jpg
+image: /blog-assets/images/pexels-pixabay-51958.jpg
 image_alt: Mountain landscape
 tags:
   - javascript

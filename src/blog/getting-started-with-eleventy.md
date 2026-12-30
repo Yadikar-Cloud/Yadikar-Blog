@@ -4,7 +4,7 @@ description: Learn how to set up your first Eleventy project and understand the 
 date: 2025-01-15
 author: john-doe
 slug: getting-started-with-eleventy
-image: /assets/images/pexels-pixabay-52536.jpg
+image: /blog-assets/images/pexels-pixabay-52536.jpg
 image_alt: Code on a computer screen
 tags:
   - tutorial

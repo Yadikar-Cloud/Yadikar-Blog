@@ -4,7 +4,7 @@ description: Learn essential techniques for creating websites that are accessibl
 date: 2025-01-05
 author: john-doe
 slug: building-accessible-websites
-image: /assets/images/pexels-jsalamanca-61127.jpg
+image: /blog-assets/images/pexels-jsalamanca-61127.jpg
 image_alt: Person using a laptop
 tags:
   - accessibility
