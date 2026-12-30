@@ -1,124 +1,131 @@
 ---
 title: Privacy Policy
 description: "How we handle your data (spoiler: we're pretty chill about it)"
-last_updated: 2024-01-15
+last_updated: 2026-11-15
 ---
 
-## Your Privacy Matters (No, Really!)
+## Introduction
 
-We take your privacy seriously. So seriously that we wrote this entire page about it. That's commitment.
+At Yadikar, one of our main priorities is the privacy of our users of Yadikar Start Page. This Privacy Policy document contains types of information that is collected and recorded by Yadikar Start Page and how we use it.
 
-## What Information We Collect
+If you have additional questions or require more information about our Privacy Policy, do not hesitate to contact us.
 
-### Information You Give Us
+## General Data Protection Regulation
 
-When you use our website, you might voluntarily provide:
+We are a Data Controller of your information.
 
-- **Your admiration** - We can sense it through the screen
-- **Contact form submissions** - If we have a contact form (check the contact page)
-- **Your good vibes** - These are collected automatically and stored in our hearts
+Yadikar's legal basis for collecting and using the personal information described in this Privacy Policy depends on the Personal Information we collect and the specific context in which we collect the information:
 
-### Information Collected Automatically
+- Yadikar needs to perform a contract with you (for example, to provide your account and saved settings).
+- You have given Yadikar permission to do so.
+- Processing your personal information is in Yadikar's legitimate interests.
+- Yadikar needs to comply with the law.
 
-When you visit our site, we might automatically collect:
+Yadikar will retain your personal information only for as long as it is necessary for the purposes set out in this Privacy Policy. Account data and saved settings are kept until you delete them or your account (see "Data Retention and Deletion" below). We will retain and use your information to the extent necessary to comply with our legal obligations, resolve disputes, and enforce our policies.
 
-- **Browser type** - Are you a Chrome person or a Firefox rebel?
-- **Device type** - Phone, tablet, or a smart fridge? We don't judge
-- **Pages visited** - So we know which pages are the cool kids
-- **Time spent** - Hopefully long enough to appreciate our design choices
+If you are a resident of the European Economic Area (EEA), you have certain data protection rights. If you wish to be informed what Personal Information we hold about you and if you want it to be removed from our systems, you can do so yourself within the application or contact us.
 
-## How We Use Your Information
+In certain circumstances, you have the following data protection rights:
 
-We use collected information to:
+- The right to access, update or to delete the information we have on you.
+- The right of rectification.
+- The right to object.
+- The right of restriction.
+- The right to data portability.
+- The right to withdraw consent.
+- The right to lodge a complaint with a data protection supervisory authority in your country of residence.
 
-1. **Make the website better** - That's literally our job
-2. **Understand our audience** - Are you humans or very sophisticated bots?
-3. **Send you things** - Only if you ask us to, we promise
-4. **Feel good about ourselves** - Those visitor numbers really boost morale
+## Data Collection and Usage
 
-## Cookies
+Yadikar Start Page is designed with privacy in mind. The page runs in your browser. Search suggestion requests pass through our server, as described below. Shortcut links you add remain on your device unless you choose to save your settings to your account. We do not require you to create an account to use the application.
 
-### What Are Cookies?
+When you use Yadikar Start Page, we may collect the following types of information:
 
-Cookies are small files stored on your device. Not the delicious kind. We know, we're disappointed too.
+- Account information, only if you choose to create an account (see "Account Data and Settings" below).
+- Application settings (language, theme image, font family, font size, weather bar, and your shortcut links), only if you choose to save them to your account (see "Account Data and Settings" below).
+- Application usage statistics (features used, performance metrics).
+- Device information (operating system, app version).
+- Crash reports and error logs to improve application stability.
 
-### Types of Cookies We Use
+## Account Data and Settings
 
-| Cookie Type | Purpose | Deliciousness Level |
-|-------------|---------|---------------------|
-| Essential | Make the site work | 0/10 (not edible) |
-| Analytics | Help us improve | 0/10 (still not edible) |
-| Preferences | Remember your settings | 0/10 (you seeing a pattern?) |
+If you create an account, we store your account data on our servers so that you can sign in and use account-based features. Account data is limited to what is needed to create and operate your account, such as your sign-in credentials and the contact information you provide at registration.
 
-### Managing Cookies
+Application settings (such as your language, theme image, font, font size, and custom shortcut links) are stored on our servers only when you choose to save or synchronize them. If you do not choose to do so, your settings remain in your browser on your device only. You can stop saving settings to our servers at any time.
 
-You can disable cookies in your browser settings. The website might not work as well, and you'll hurt our feelings a little, but it's your choice.
+We use this data only to provide the features you asked for, to keep your account secure, and to respond to your support requests. We do not sell your personal information, and we do not share it for advertising or cross-context behavioral advertising purposes.
+
+## Searches, Shortcut Links and Weather
+
+As you type, search suggestion queries pass through our server to the selected suggestion provider. Server access logs may record these requests, including the query. When you submit a search, it is sent directly from your browser to the selected search engine. The shortcut links you add, edit, or remove are kept in your browser unless you choose to save them to your account.
+
+The weather bar may ask your browser for permission to use your location, or use a location you choose, in order to show a forecast. Your location is sent to a weather service only to retrieve the forecast and is not stored on our servers. You can decline the location permission or hide the weather bar in the settings at any time.
+
+## Log Files and Analytics
+
+Yadikar Start Page may collect anonymous usage analytics to help us improve the application. This information may include application version, operating system, feature usage patterns, and performance metrics. This analytics data is aggregated and does not contain the content of your searches. You can opt out of analytics at any time.
+
+To generate trending searches, search queries and the selected language are also sent to Yadikar's trending service with a random identifier that changes hourly and is stored locally. The service filters queries that resemble email addresses or phone numbers, aggregates searches, and may display popular search terms to other users.
+
+## Cookies and Local Storage
+
+Yadikar Start Page does not use cookies. Yadikar Start Page may use local storage mechanisms to save your preferences, settings, and application state. This data is stored locally on your device and is not transmitted to external servers unless you choose to save your settings to your account. No cookies are used to maintain your session or preferences.
 
 ## Third-Party Services
 
-We might use third-party services that have their own privacy policies:
+Yadikar Start Page uses third-party services, such as the search engines you choose, a weather service, and website icons loaded from search engine providers. When your browser connects to these services, they may receive technical information such as your IP address, and you are subject to their privacy policies. Links on the page to other Yadikar apps (Yadikar Editor, Yadikar Typist, Uyghur Cuisine) and to any website you add are governed by the privacy policies of those apps and websites. We recommend reviewing them.
 
-- **Analytics providers** - They help us count visitors without using our fingers
-- **Font providers** - For those beautiful typefaces
-- **CDN services** - Making the site fast and snappy
+Note that Yadikar has no access to or control over cookies or data collected by third-party services.
 
-These third parties promise to be responsible with your data. We've given them the "please be nice" talk.
+## Data Retention and Deletion
+
+You can delete your account data and saved settings yourself at any time, without needing to contact us. Deleting your account removes your account data and any settings stored on our servers. You can also delete only your saved settings and keep your account. Deletion requests made within the application are processed promptly, and data is removed from our active systems; copies in encrypted backups are removed in the normal course of backup rotation. We may retain limited information where required by law, or to resolve disputes and enforce our policies.
+
+## International Data Transfers
+
+If you are located in the EEA, the United Kingdom, or Switzerland and your data is stored or processed on servers outside your country, we rely on appropriate safeguards for such transfers, such as the European Commission's Standard Contractual Clauses or an adequacy decision, where applicable.
 
 ## Data Security
 
-We protect your information using:
+We implement appropriate technical and organizational measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction. However, no method of transmission over the Internet or electronic storage is 100% secure, and we cannot guarantee absolute security. If a data breach affecting your personal information occurs, we will notify you and the relevant authorities as required by applicable law.
 
-- **HTTPS** - The little padlock that makes everything secure
-- **Common sense** - A surprisingly effective security measure
-- **Good intentions** - Not legally binding, but we mean it
+## Children's Information
 
-## Your Rights
+Another part of our priority is adding protection for children while using the internet. We encourage parents and guardians to observe, participate in, and/or monitor and guide their online activity.
+
+Yadikar Start Page does not knowingly collect any Personal Identifiable Information from children under the age of 13 (or under the higher minimum age set by the law of your country, such as 16 in some EU member states, without parental consent). If you think that your child provided this kind of information through our application, we strongly encourage you to contact us immediately and we will do our best efforts to promptly remove such information from our records.
+
+## Your Rights and Choices
 
 You have the right to:
 
-- **Access your data** - Ask us what we know about you
-- **Delete your data** - Ask us to forget you (we'll try not to take it personally)
-- **Opt out** - Say no to things you don't want
-- **Complain** - We prefer constructive feedback, but you do you
+- Access and review any personal information we have collected.
+- Request deletion of your personal information, or delete your account data and saved settings yourself within the application.
+- Correct inaccurate personal information.
+- Opt out of analytics and data collection.
+- Export your data in a portable format.
+- Stop saving your settings and links to your account at any time.
+- Withdraw your consent at any time, without affecting the lawfulness of processing carried out before withdrawal.
 
-## Children's Privacy
+We will not discriminate against you for exercising any of these rights.
 
-This website is not intended for children under 13. If you're under 13 and reading this, please:
+## Additional Information for US Residents
 
-1. Be impressed that you're reading a privacy policy
-2. Ask a parent or guardian for permission
-3. Consider a career in law, you've got the attention to detail
+If you are a resident of California or another US state with a comprehensive privacy law, you may have the right to know what personal information we collect, to request access to, correction of, or deletion of it, and to opt out of the sale or sharing of personal information. We do not sell or share your personal information as those terms are defined by these laws. You may exercise your rights by using the account controls in the application or by contacting us. We will respond to verified requests within the time required by applicable law.
 
-## International Users
+## Changes to This Privacy Policy
 
-We're on the internet, so you could be anywhere. If you're in the EU, GDPR applies. If you're on Mars, we're not sure what applies, but hello!
+We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Last Updated" date. If the changes are material, we will provide additional notice where required by law. You are advised to review this Privacy Policy periodically for any changes.
 
-## Changes to This Policy
+## Consent
 
-We might update this policy occasionally. When we do, we'll:
-
-- Update the "last updated" date
-- Try to make the new version equally entertaining
-- Notify you if changes are significant
-
-## Data Retention
-
-We keep your data for as long as necessary, which means:
-
-- **Analytics data** - Until we forget to check the dashboard
-- **Contact submissions** - Until we respond (we try to be quick)
-- **Your good vibes** - Forever, in our hearts
+By using Yadikar Start Page, you hereby consent to our Privacy Policy and agree to its terms. Where we rely on your consent (for example, to store your settings or create an account), you may withdraw it at any time.
 
 ## Contact Us
 
-Questions about privacy? Concerns? Just want to chat?
+If you have any questions about this Privacy Policy, or wish to exercise your data protection rights, please contact us through the application's support channel or visit our website.
 
-- **Email:** privacy@example.com
-- **Carrier Pigeon:** Not supported (yet)
-- **Telepathy:** Still in beta
+**Data controller contact information:**
 
----
-
-*This privacy policy is for a demo starter template. For your actual website, please create a real privacy policy that complies with applicable laws. We recommend consulting with a legal professional who won't find this nearly as amusing as we do.*
-
-**TL;DR:** This is a **demo template** for demonstration purposes only. This starter doesn't actually store, track, sniff, or collect any of your data - it's just static HTML with placeholder text. The source code is available on [GitHub](https://github.com/freshjuice-dev/electric-lime-11ty-starter). Replace this with your real privacy policy before going live!
+- **Email:** info [at] yadikar [dot] it
+- **Postal address:** Via del Cottanello, 2, 00158 Roma RM, Italy

@@ -24,6 +24,6 @@ columns:
 # Legal links
 legal:
   - label: Privacy Policy
-    url: privacy.html
+    url: /privacy/
   - label: Terms of Service
-    url: terms.html
+    url: /terms/
