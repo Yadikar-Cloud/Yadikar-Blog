@@ -1,0 +1,19 @@
+# Yadikar
+
+> Search, organize and discover!
+
+## Pages
+- [About Yadikar](https://www.yadikar.it//about/): Discover the idea behind Yadikar, a personalized browser homepage designed to make web browsing simpler, smarter, and more convenient.
+- [Blog](https://www.yadikar.it//blog/): Articles, tutorials, and updates from Yadikar team.
+- [Contact](https://www.yadikar.it//contact/): Get in touch with us. We&#39;d love to hear from you.
+- [Home](https://www.yadikar.it//features/): A vibrant 11ty starter with Tailwind CSS and Alpine.js. Fast, accessible, and beautifully designed.
+- [Typography Test](https://www.yadikar.it//typography/): A comprehensive test page showcasing all typography styles and prose elements.
+
+## Blog
+- [How to make Yadikar your homepage on Chrome](https://www.yadikar.it//blog/how-to-make-yadikar-your-homepage-on-chrome/): A step-by-step guide to set Yadikar as homepage on Chrome web browser.
+- [How to make Yadikar your homepage on Edge](https://www.yadikar.it//blog/how-to-make-yadikar-your-homepage-on-Edge/): A step-by-step guide to set Yadikar as homepage on Edge web browser.
+- [How to make Yadikar your homepage on Firefox](https://www.yadikar.it//blog/how-to-make-yadikar-your-homepage-on-Firefox/): A step-by-step guide to set Yadikar as homepage on Firefox web browser.
+
+## Authors
+- [Jane Smith](https://www.yadikar.it//authors/jane-smith/): Frontend developer and CSS enthusiast. Loves exploring new web technologies and sharing knowledge wi...
+- [John Doe](https://www.yadikar.it//authors/john-doe/): Full-stack developer passionate about web performance and accessibility. Building better user experi...

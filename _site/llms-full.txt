@@ -1,0 +1,97 @@
+# Yadikar
+
+> Search, organize and discover!
+
+---
+
+## Pages
+
+### About Yadikar
+
+URL: https://www.yadikar.it//about/
+
+About Yadikar Yadikar is a personalized browser homepage that brings web search, trending topics, news, weather, and your favorite websites together in one place. It is designed to make everyday browsing simpler, more organized, and more personalized. Why Yadikar? Yadikar is your ultimate search hub. You can search with Google, Bing, DuckDuckGo, Yahoo, Baidu, Brave, YouTube, and Wikipedia. Switching between the search engines is very easy; just select one of them, and it stays the same even after reopening the app. To make your search journey easy, Yadikar also shows suggestions as you type in the search box. For YouTube and Wikipedia, Yadikar also shows a preview of the suggested item when you click on it. Yadikar started with a simple idea: having the same homepage on all your browsers. Yadikar also lets you decide what you want on your browser homepage. It allows you to hide/show the weather bar and news feeds. You can also use it without creating an account. You can also decide which data to sync, etc. Beyond search and shortcuts, Yadikar brings together weather updates, trending topics, and top news, giving you a convenient way to discover what&#39;s happening and stay informed every time you open your browser. What Makes Yadikar Different? Yadikar combines several everyday browsing essentials into one convenient experience: Unified Search: Switch between multiple search engines directly from your homepage without changing browser settings. Trending Topics: Discover what&#39;s popular across Yadikar, YouTube, and Wikipedia. News &amp;amp; Information: Stay up to date with top headlines and breaking news around the world. Weather &amp;amp; Local Time: get daily weather broadcast in your city or any city you would like. Personalization: Organize your favorite websites and apps, customize your homepage, and adjust its appearance. Cross-Device Sync: Keep your personalized settings and saved content synchronized across supported browsers and devices. Built for Everyone The web is global, and your browsing experience should be too. Yadikar puts multilingual support at the heart of the experience. When you select a language, Yadikar aims to present the entire experience in that language, including interface elements, search trends, news, and other available information. Combined with a clean, responsive, and intuitive design, this makes Yadikar easier to use across different languages, devices, and browsing preferences. The Project Behind Yadikar Yadikar is an independently developed project that continues to evolve. It is built around the idea that a browser homepage should be more than a starting page — it should be a useful part of your everyday digital experience. Development is ongoing, with improvements, new features, and refinements guided by real-world usage and feedback. The goal is simple: create a minimal, accessible, and powerful starting point for exploring the web. Get in Touch Feedback and ideas help make Yadikar better. Whether you have a suggestion, found an issue, or simply want to share your experience, your input is welcome. Visit the Contact page to get in touch.
+
+---
+
+### Blog
+
+URL: https://www.yadikar.it//blog/
+
+Blog Articles, tutorials, and updates from Yadikar team. Dec 30, 2026 How to make Yadikar your homepage on Chrome A step-by-step guide to set Yadikar as homepage on Chrome web browser. Read more Dec 30, 2026 How to make Yadikar your homepage on Edge A step-by-step guide to set Yadikar as homepage on Edge web browser. Read more Dec 30, 2026 How to make Yadikar your homepage on Firefox A step-by-step guide to set Yadikar as homepage on Firefox web browser. Read more
+
+---
+
+### Contact
+
+URL: https://www.yadikar.it//contact/
+
+Have a question or want to work together? Fill out the form and we&#39;ll get back to you as soon as possible. 📧 Email info@yadikar.it 📍 Address Via del Cottanello, 2, 00158 Roma RM, Italy Name Email Subject Select a subject General Inquiry Advertise with us Support Feedback Other Message Send Message
+
+---
+
+### Home
+
+URL: https://www.yadikar.it//features/
+
+Search + News + Weather Your personalized home to the web Yadikar brings search engines, trending topics, news, weather, and your favorite websites together in one customizable browser homepage. Personalize your experience and sync it across your devices. Get Started Minimal yet powerful Enjoy a clean, simple, and minimal browser homepage with powerful search tools. 🔎 Unified Search Search the web with your favorite search engines, all from one convenient browser homepage. 📈 Trending Topics Discover what&#39;s capturing attention with trending searches, popular YouTube videos, and popular Wikipedia articles. 📰 Wolrdwide News Keep up with the top headlines and breaking news from trusted 50+ news sources around the globe, right from your homepage. 🌤️ Weather &amp; Local Time Check weather conditions and local time at a glance, keeping useful everyday information within easy reach. 🎨 Make It Your Own Personalize your browser homepage with your favorite websites, app collections, layouts, and appearance. 🌍 Multilingual Experience From search trends and news to interface elements and information, Yadikar brings everything together in your language. Latest Posts View All Dec 30, 2026 How to make Yadikar your homepage on Chrome A step-by-step guide to set Yadikar as homepage on Chrome web browser. Read more Dec 30, 2026 How to make Yadikar your homepage on Edge A step-by-step guide to set Yadikar as homepage on Edge web browser. Read more Dec 30, 2026 How to make Yadikar your homepage on Firefox A step-by-step guide to set Yadikar as homepage on Firefox web browser. Read more Frequently Asked Questions Common questions about the Yadikar. What&amp;#39;s Yadikar? Yadikar is a personalized browser homepage that brings web search, trending topics, news, weather, and your favorite websites and apps together in one place. It makes browsing simpler, more organized, and more personalized. Is Yadikar free? Yes! Yadikar is free to use. You can personalize your homepage, explore trending topics, access multiple search engines, and enjoy its features without a subscription. How can I switch between different search engines? You can switch between supported search engines directly from the Yadikar search box. Simply select your preferred search engine and start searching without changing your browser settings. Does Yadikar respect my privacy? Yadikar is designed with your privacy in mind. We never collect any information that you choose not to share with us. For details about data collection, storage, and usage, please read our Privacy Policy. Does Yadikar have browser extensions? Yes! Yadikar offers browser extensions that make it easier to use Yadikar while browsing. You can install the extension for supported browsers and enjoy a more integrated browsing experience. Can I access my personalized homepage on different devices? Yes! Sign in to your Yadikar account to synchronize your personalized settings and saved content across supported browsers and devices, so your browsing experience stays consistent whichever device you are on. Ready to get started? Give your browsing experience a fresh start. Search, discover, and stay connected with the world. Get Started
+
+---
+
+### Typography Test
+
+URL: https://www.yadikar.it//typography/
+
+This page demonstrates all the typography styles available in the Electric Lime starter. It serves as both a test page and a reference for content creators. Headings Headings help organize content into logical sections. Here are all six heading levels: Heading Level 1 Heading Level 2 Heading Level 3 Heading Level 4 Heading Level 5 Heading Level 6 Paragraphs and Text Regular paragraphs are styled for optimal readability with appropriate line height and spacing. Here&#39;s an example of a longer paragraph: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. You can also use bold text for emphasis, italic text for titles or foreign words, and bold italic when you really need to make a point. There&#39;s also strikethrough for deleted content. Links Links are styled with the primary color: Visit our homepage or check out GitHub. Lists Unordered Lists First item in the list Second item with more content Nested item one Nested item two Third item at the root level Ordered Lists First step in the process Second step with more details Sub-step A Sub-step B Third and final step Blockquotes &amp;quot;Design is not just what it looks like and feels like. Design is how it works.&amp;quot; — Steve Jobs Blockquotes can also contain multiple paragraphs: This is the first paragraph of a longer quote. And this is the second paragraph, continuing the thought from above. Code Inline code looks like this: const greeting = &amp;quot;Hello, World!&amp;quot; and can be used within sentences. Code blocks are great for larger snippets: // A simple function example function greet(name) { return `Hello, ${name}!`; } console.log(greet(&quot;World&quot;));/* CSS example */ .button { background-color: var(--color-primary-600); color: white; padding: 0.5rem 1rem; border-radius: 0.375rem; } Tables Feature Basic Pro Enterprise Pages 10 100 Unlimited Storage 1 GB 10 GB 100 GB Support Email Priority Dedicated Price Free $19/mo $99/mo Images Images can be included using markdown syntax. Example: ![Alt text](/path/to/image.jpg) Horizontal Rules Content above the rule. Content below the rule. Other Elements Abbreviations The HTML specification is maintained by the W3C. Keyboard Input To save a file, press Ctrl + S (or Cmd + S on Mac). Marked Text You can highlight important information using the mark element. Small Text This is some fine print that you probably don&#39;t need to read. Definition Lists Eleventy A simpler static site generator Tailwind CSS A utility-first CSS framework Alpine.js A lightweight JavaScript framework Summary This typography test page covers all the common prose elements you&#39;ll encounter when creating content. The styles are designed to be readable, accessible, and visually appealing across all devices.
+
+---
+
+## Blog Posts
+
+### How to make Yadikar your homepage on Chrome
+
+URL: https://www.yadikar.it//blog/how-to-make-yadikar-your-homepage-on-chrome/
+Date: December 30, 2026
+Author: Yadikar
+
+Desktop Open Google Chrome web browser on your PC. then click on three dots button on top right corner. then click on &amp;quot;Settings&amp;quot; button on the bottom of the popup. On the &amp;quot;Settings&amp;quot; tab, click on the &amp;quot;On startup&amp;quot; button on the left sidebar. Then choose the &amp;quot;Open a specific page or set of pages&amp;quot; option, Then click on the &amp;quot;Add a new page&amp;quot; button. This will open a new dialog &amp;quot;Add a new page&amp;quot;. In the &amp;quot;Site URL&amp;quot; field insert &amp;quot;https://www.yadikar.it/&amp;quot; and click &amp;quot;Add&amp;quot;. Then close the Chrome and reopen Chrome. Mobile Open Google Chrome web browser on your mobile. then tap on three dots button on top right corner. then scroll to bottom and tap on &amp;quot;Settings&amp;quot; button (3rd last). On the &amp;quot;Settings&amp;quot; page, go to &amp;quot;Advanced&amp;quot; section, then tap on &amp;quot;Homepage&amp;quot; button. On the &amp;quot;Homepage&amp;quot; page set the switch to &amp;quot;On&amp;quot; position. Then select the second option in &amp;quot;Open this page&amp;quot; section, then insert &amp;quot;https://www.yadikar.it/&amp;quot;. Then Go back to main page of Chrome and click on &amp;quot;Home&amp;quot; icon on top left to open Yadikar.
+
+---
+
+### How to make Yadikar your homepage on Edge
+
+URL: https://www.yadikar.it//blog/how-to-make-yadikar-your-homepage-on-Edge/
+Date: December 30, 2026
+Author: Yadikar
+
+Desktop Open Microsoft Edge web browser on your PC. then click on three dots button on top right corner next to Microsoft Copilot icon. then click on &amp;quot;Settings&amp;quot; button on the bottom of the popup. On the &amp;quot;Settings&amp;quot; tab, click on the &amp;quot;Start, home, and new tab page&amp;quot; button on the left sidebar. Then under the &amp;quot;On startup&amp;quot; section, choose the &amp;quot;Open custom sites&amp;quot;. Then click on the &amp;quot;Add site&amp;quot; button. This will open a new dialog &amp;quot;Add site&amp;quot;. In the input field insert &amp;quot;https://www.yadikar.it/&amp;quot; and click &amp;quot;Add&amp;quot;. Then close the Edge and reopen the Edge. Mobile Open Microsoft Edge web browser on your mobile. then tap on three lines button on bottom right corner. then tap on &amp;quot;Settings&amp;quot; button (under &amp;quot;Sign in&amp;quot; blue button). On the &amp;quot;Settings&amp;quot; page, go to second section, then tap on &amp;quot;New tab page&amp;quot; button. On the &amp;quot;New tab page&amp;quot;, go to &amp;quot;Home page&amp;quot; section and choose &amp;quot;A specific page&amp;quot;. On the &amp;quot;Set home page&amp;quot; popup, insert &amp;quot;https://www.yadikar.it/&amp;quot; in &amp;quot;Enter web address&amp;quot; field and tap on &amp;quot;Save&amp;quot; button. Then Go back to home screen of Edge and click on three lines button on bottom right corner. then click on &amp;quot;Home&amp;quot; button on the middle left to open Yadikar.
+
+---
+
+### How to make Yadikar your homepage on Firefox
+
+URL: https://www.yadikar.it//blog/how-to-make-yadikar-your-homepage-on-Firefox/
+Date: December 30, 2026
+Author: Yadikar
+
+Desktop Open Firefox web browser on your PC. then click on three lines button on top right corner. then click on &amp;quot;Settings&amp;quot; button on the bottom of the popup. On the &amp;quot;Settings&amp;quot; tab, click on the &amp;quot;Home and startup&amp;quot; button on the left sidebar. Then under the &amp;quot;Homepage&amp;quot; section, choose &amp;quot;Custom URL...&amp;quot; option under &amp;quot;New window&amp;quot;. then click on &amp;quot;Choose specific site&amp;quot;. On the &amp;quot;Website address(es)&amp;quot; section, click on &amp;quot;Enter address&amp;quot; input box and insert &amp;quot;https://www.yadikar.it/&amp;quot; and click &amp;quot;Add address&amp;quot;. Then close the Firefox and reopen Firefox. Mobile Note: Firefox mobile browser does not support setting custom homepage in its latest version.
+
+---
+
+## Authors
+
+### Jane Smith
+
+URL: https://www.yadikar.it//authors/jane-smith/
+
+Frontend developer and CSS enthusiast. Loves exploring new web technologies and sharing knowledge with the community.
+
+---
+
+### John Doe
+
+URL: https://www.yadikar.it//authors/john-doe/
+
+Full-stack developer passionate about web performance and accessibility. Building better user experiences one line at a time.
+
+---
