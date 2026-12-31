@@ -95,15 +95,16 @@ description: Get in touch with us. We'd love to hear from you.
                 });
 
                 const result = await response.json();
+                formMessage.textContent = result.message;
                 formMessage.classList.remove('hidden');
-                console.log('Contact API response:', result);
+                //console.log('Contact API response:', result);
                 if (response.ok && result.success) {
-                    formMessage.textContent = '✔ ' + result.message;
-                    formMessage.style.color = '#16a34a';
+                    formMessage.classList.add('text-green-600');
+                    formMessage.classList.remove('text-red-600');
                     contactForm.reset();
                 } else {
-                    formMessage.textContent = '✖ ' + result.message;
-                    formMessage.style.color = '#dc2626';
+                    formMessage.classList.add('text-red-600');
+                    formMessage.classList.remove('text-green-600');
                 }
 
             } catch (error) {
