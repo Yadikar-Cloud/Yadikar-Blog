@@ -6,7 +6,7 @@
 - [About Yadikar](https://www.yadikar.it//about/): Discover the idea behind Yadikar, a personalized browser homepage designed to make web browsing simpler, smarter, and more convenient.
 - [Blog](https://www.yadikar.it//blog/): Articles, tutorials, and updates from Yadikar team.
 - [Contact](https://www.yadikar.it//contact/): Get in touch with us. We&#39;d love to hear from you.
-- [Home](https://www.yadikar.it//features/): A vibrant 11ty starter with Tailwind CSS and Alpine.js. Fast, accessible, and beautifully designed.
+- [Features](https://www.yadikar.it//features/): A vibrant 11ty starter with Tailwind CSS and Alpine.js. Fast, accessible, and beautifully designed.
 - [Typography Test](https://www.yadikar.it//typography/): A comprehensive test page showcasing all typography styles and prose elements.
 
 ## Blog
