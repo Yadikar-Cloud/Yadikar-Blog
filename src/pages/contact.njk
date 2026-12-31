@@ -96,7 +96,7 @@ description: Get in touch with us. We'd love to hear from you.
 
                 const result = await response.json();
                 formMessage.classList.remove('hidden');
-
+                console.log('Contact API response:', result);
                 if (response.ok && result.success) {
                     formMessage.textContent = '✔ ' + result.message;
                     formMessage.style.color = '#16a34a';
