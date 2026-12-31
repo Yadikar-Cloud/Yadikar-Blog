@@ -36,7 +36,7 @@ description: Get in touch with us. We'd love to hear from you.
   </div>
 
   <div class="card">
-    <form action="/contact.php" method="POST" class="space-y-6">
+    <form id="contactForm" action="/contact.php" method="POST" class="space-y-6">
       <div class="form-group">
         <label for="name" class="form-label">Name</label>
         <input type="text" id="name" name="name" required placeholder="Your name">
@@ -70,6 +70,55 @@ description: Get in touch with us. We'd love to hear from you.
         variant: "primary",
         full: true
       }) }}
+      // show send feedback
+      <div id="formMessage" class="hidden mt-4" role="status"></div>
     </form>
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const contactForm = document.getElementById('contactForm');
+        const formMessage = document.getElementById('formMessage');
+
+        if (!contactForm || !formMessage) return;
+
+        contactForm.addEventListener('submit', async (event) => {
+            event.preventDefault();
+
+            const button = contactForm.querySelector('button[type="submit"]');
+
+            button.disabled = true;
+            button.textContent = 'Sending...';
+            formMessage.classList.add('hidden');
+
+            try {
+                const response = await fetch(contactForm.action, {
+                    method: 'POST',
+                    body: new FormData(contactForm)
+                });
+
+                const result = await response.json();
+
+                formMessage.textContent = result.message;
+                formMessage.classList.remove('hidden');
+
+                if (response.ok && result.success) {
+                    formMessage.classList.add('text-green-600');
+                    formMessage.classList.remove('text-red-600');
+                    contactForm.reset();
+                } else {
+                    formMessage.classList.add('text-red-600');
+                    formMessage.classList.remove('text-green-600');
+                }
+
+            } catch (error) {
+                formMessage.textContent = 'Something went wrong. Please try again.';
+                formMessage.classList.remove('hidden');
+                formMessage.classList.add('text-red-600');
+            } finally {
+                button.disabled = false;
+                button.textContent = 'Send Message';
+            }
+        });
+    });
+    </script>    
   </div>
 </div>
