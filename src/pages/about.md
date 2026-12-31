@@ -5,17 +5,17 @@ description: Discover the idea behind Yadikar, a personalized browser homepage d
 
 # About Yadikar
 
-Yadikar is a personalized browser homepage that brings web search, trending topics, news, weather, and your favorite websites together in one place. It is designed to make everyday browsing simpler, more organized, and more personal.
+Yadikar is a personalized browser homepage that brings web search, trending topics, news, weather, and your favorite websites together in one place. It is designed to make everyday browsing simpler, more organized, and more personalized.
 
 ## Why Yadikar?
 
-Yadikar is your ultimate search hub. You can search with Google, Bing, DuckDuckGo, Yahoo, Baidu, Brave, YouTube, and Wikipedia. Switching between the search engines is very easy; just select one of them, and it stays the same even after reopening the app. To make your search journey easy, Yadikar also shows suggestions as you type in the search box. For YouTube and Wikipedia, Yadikar also shows a preview of the suggested item when you click it.
+Yadikar is your ultimate search hub. You can search with Google, Bing, DuckDuckGo, Yahoo, Baidu, Brave, YouTube, and Wikipedia. Switching between the search engines is very easy; just select one of them, and it stays the same even after reopening the app. To make your search journey easy, Yadikar also shows suggestions as you type in the search box. For YouTube and Wikipedia, Yadikar also shows a preview of the suggested item when you click on it.
 
 Yadikar started with a simple idea: **having the same homepage on all your browsers.**
 
-Yadikar also lets you decide what you want on your browser homepage. It allows you to hide/show the weather bar and news. You can also use it without creating an account. You can also decide which data to sync, etc.
+Yadikar also lets you decide what you want on your browser homepage. It allows you to hide/show the weather bar and news feeds. You can also use it without creating an account. You can also decide which data to sync, etc.
 
-Beyond search and shortcuts, Yadikar brings together weather updates, trending topics, and news, giving you a convenient way to discover what's happening and stay informed every time you open your browser.
+Beyond search and shortcuts, Yadikar brings together weather updates, trending topics, and top news, giving you a convenient way to discover what's happening and stay informed every time you open your browser.
 
 ## What Makes Yadikar Different?
 

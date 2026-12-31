@@ -4,7 +4,7 @@ description: A step-by-step guide to set Yadikar as homepage on Firefox web brow
 date: 2026-12-30
 author: Yadikar
 slug: how-to-make-yadikar-your-homepage-on-Firefox
-image: https://www.yadikar.it/img/grassland.webp
+image: /blog-assets/images/Firefox/autumn.jpg
 image_alt: Yadikar Homepage
 tags:
   - Firefox

@@ -4,7 +4,7 @@ description: A step-by-step guide to set Yadikar as homepage on Edge web browser
 date: 2026-12-30
 author: Yadikar
 slug: how-to-make-yadikar-your-homepage-on-Edge
-image: https://www.yadikar.it/img/sunset.webp
+image: /blog-assets/images/Edge/grassland.webp
 image_alt: Yadikar Homepage
 tags:
   - Microsoft Edge

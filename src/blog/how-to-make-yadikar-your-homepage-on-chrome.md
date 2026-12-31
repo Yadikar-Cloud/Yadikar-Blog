@@ -4,7 +4,7 @@ description: A step-by-step guide to set Yadikar as homepage on Chrome web brows
 date: 2026-12-30
 author: Yadikar
 slug: how-to-make-yadikar-your-homepage-on-chrome
-image: https://www.yadikar.it/img/river.webp
+image: /blog-assets/images/Chrome/river.webp
 image_alt: Yadikar Homepage
 tags:
   - Google Chrome
