@@ -70,7 +70,6 @@ description: Get in touch with us. We'd love to hear from you.
         variant: "primary",
         full: true
       }) }}
-      // show send feedback
       <div id="formMessage" class="hidden mt-4" role="status"></div>
     </form>
     <script>
@@ -117,6 +116,7 @@ description: Get in touch with us. We'd love to hear from you.
                 button.disabled = false;
                 button.textContent = 'Send Message';
             }
+            contactForm.reset();
         });
     });
     </script>    
