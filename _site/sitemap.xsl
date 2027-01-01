@@ -99,8 +99,8 @@
             </table>
           </xsl:if>
           <div class="footer">
-            <p class="timestamp">Last built on December 31, 2026 at 05:21 PM UTC</p>
-            <p>&#169; 2026 Yadikar. All rights reserved.</p>
+            <p class="timestamp">Last built on January 1, 2027 at 09:52 AM UTC</p>
+            <p>&#169; 2027 Yadikar. All rights reserved.</p>
           </div>
         </div>
       </body>

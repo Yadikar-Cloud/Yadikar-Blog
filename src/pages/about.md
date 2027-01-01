@@ -13,7 +13,7 @@ Yadikar is your ultimate search hub. You can search with Google, Bing, DuckDuckG
 
 Yadikar started with a simple idea: **having the same homepage on all your browsers.**
 
-Yadikar also lets you decide what you want on your browser homepage. It allows you to hide/show the weather bar and news feeds. You can also use it without creating an account. You can also decide which data to sync, etc.
+Yadikar also lets you decide what you want to have on your browser homepage. It allows you to hide/show the weather bar and news feeds. You can also use it without creating an account. You can also decide which data to sync, etc.
 
 Beyond search and shortcuts, Yadikar brings together weather updates, trending topics, and top news, giving you a convenient way to discover what's happening and stay informed every time you open your browser.
 
